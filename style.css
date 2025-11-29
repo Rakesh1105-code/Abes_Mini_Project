@@ -1,0 +1,405 @@
+
+body {
+    margin: 0;
+    background: #0a0a0a;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    width: 100%;
+    background: #111;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.6);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #f9d400;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-links li a:hover {
+    background: #f9d400;
+    color: #000;
+}
+
+/* LOGIN */
+.login-container {
+    width: 300px;
+    margin: 100px auto;
+    background: #111;
+    padding:50px;
+    border-radius: 12px;
+    border: 1px solid #333;
+box-shadow: 5px 5px 3px 0px yellowgreen;
+
+
+}
+.brand{
+   color:rgb(238, 224, 144);
+   background-color: rgb(114, 116, 110);
+   font-family: sans-serif;
+   margin-top:30px;
+   font-size: 30px;
+}
+
+.login-container input,
+.login-container button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+}
+
+.login-container input {
+    background: #222;
+    color: #fff;
+}
+
+.login-container button {
+    background: #f9d400;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-container button:hover {
+    background: #e6c200;
+}
+
+/* MAIN */
+.main {
+    text-align: center;
+    padding: 20px;
+}
+
+.search {
+    width: 320px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    margin: 20px auto;
+    display: block;
+    font-size: 16px;
+    background: #222;
+    color: #fff;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+}
+
+.card {
+    width: 230px;
+    background: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    border: 1px solid #333;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0 5px;
+}
+
+.card p {
+    margin: 0 0 12px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(249,212,0,0.5);
+    border-color: #f9d400;
+}
+
+/* TITLE */
+.title {
+    background: #f9d400;
+    color: #000;
+    display: inline-block;
+    padding: 8px 22px;
+    border-radius: 10px;
+    margin-top: 25px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+/* BOOKING */
+.booking-box {
+    margin: 25px auto;
+    width: 320px;
+}
+
+.booking-box input,
+.booking-box button {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: none;
+    font-size: 14px;
+}
+
+.booking-box input {
+    background: #222;
+    color: #fff;
+}
+
+.booking-box button {
+    background: #f9d400;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.booking-box button:hover {
+    background: #e6c200;
+}
+
+/* ALERT */
+.booked {
+    display: none;
+    width: 100%;
+    max-width: 400px;
+    margin: 10px auto;
+    background: #1a1a1a;
+    border: 2px solid #f9d400;
+    color: #f9d400;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+    border-radius: 10px;
+    position: fixed;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 999;
+    box-shadow: 0 4px 12px rgba(249,212,0,0.5);
+}
+
+
+
+@media (max-width: 900px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+    .nav-links {
+        gap: 15px;
+    }
+    .card {
+        width: 45%;
+    }
+}
+
+
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .search {
+        width: 90%;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .booking-box {
+        width: 90%;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 12px 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    .nav-links li a {
+        font-size: 16px;
+    }
+
+    .menu {
+        gap: 15px;
+    }
+
+    .card {
+        width: 45%;
+    }
+
+    .search {
+        width: 80%;
+    }
+
+    .booking-box {
+        width: 80%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .logo {
+        font-size: 22px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .nav-links li a {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .search {
+        width: 90%;
+        font-size: 14px;
+    }
+
+    .booking-box {
+        width: 90%;
+    }
+
+    .title {
+        font-size: 16px;
+        padding: 6px 16px;
+    }
+
+    .booked {
+        max-width: 90%;
+        font-size: 14px;
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    .navbar {
+        padding: 12px 20px;
+    }
+    .nav-links {
+        gap: 15px;
+    }
+    .nav-links li a {
+        font-size: 16px;
+    }
+    .menu {
+        gap: 15px;
+    }
+    .card {
+        width: 45%;
+    }
+    .search {
+        width: 80%;
+    }
+    .booking-box {
+        width: 80%;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+        padding: 12px 15px;
+    }
+    .logo {
+        font-size: 22px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+    .nav-links li a {
+        font-size: 14px;
+        padding: 6px 8px;
+    }
+    .card {
+        width: 90%;
+    }
+    .search {
+        width: 90%;
+        font-size: 14px;
+    }
+    .booking-box {
+        width: 90%;
+    }
+    .title {
+        font-size: 16px;
+        padding: 6px 16px;
+    }
+    .booked {
+        max-width: 90%;
+        font-size: 14px;
+    }
+}

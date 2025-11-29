@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login - Baba_Ka_Dhaba</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-body">
+
+  <div class="login-container">
+    <h2 class="brand"><center>🍽 Have A Bite Cafe</center></h2>
+    <p class="sub">Login to continue and book your table</p>
+
+    <form class="login-form" onsubmit="loginUser(event)">
+      <input type="text" id="username" placeholder="Enter your name" required />
+      <input type="password" id="pwd" placeholder="Password (any)" required />
+      <button type="submit" class="btn">Login</button>
+    </form>
+
+    <p class="hint">Dont' have account ??</p>
+   
+   <button type="submit">Sign-Up</button>
+  </div>
+
+<script>
+  function loginUser(e){
+    e.preventDefault();
+    let name = document.getElementById("username").value.trim();
+    if(!name) return;
+    localStorage.setItem("restaurantUser", name);
+    window.location.href = "index.html";
+  }
+</script>
+
+</body>
+</html>
